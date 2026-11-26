@@ -1,4 +1,4 @@
-# synoptic-com
+# Synoptic
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-synoptic-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://synoptic.com/
+Synoptic provides a real‑time data API that aggregates news, filings, social media, and market‑moving information from diverse sources. It delivers low‑latency streams for traders, AI agents, and applications, enabling rapid decision‑making before headlines break. The platform unifies fragmented feeds into an event‑driven marketplace, offering customizable streams and a developer portal for integration.
+
+**Areas:** Data · Real-time · Finance · News · API
+
+## Synoptic on APIs.io
+
+Everything profiled for Synoptic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/synoptic-com/](https://apis.io/providers/synoptic-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Synoptic AsyncAPI](https://apis.io/apis/synoptic-com/synoptic-asyncapi/) — AsyncAPI spec for Synoptic real‑time data streams.
+- [Synoptic API](https://apis.io/apis/synoptic-com/synoptic-com-api/) — Synoptic API as documented publicly: 17 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (2)
+
+Event-driven and webhook contracts.
+
+- [Synoptic WebSocket API](https://apis.io/asyncapis/synoptic-com/synoptic-com-asyncapi/)
+- [Synoptic WebSocket API](https://apis.io/asyncapis/synoptic-com/synoptic-com-dev-asyncapi/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1StreamPackagesStreampackageidStreamsResponse](https://apis.io/schemas/synoptic-com/synoptic-com-get-v1-stream-packages-streampackageid-streams-response/)
+- [GetV1StreamsStreamidPostPostidResponse](https://apis.io/schemas/synoptic-com/synoptic-com-get-v1-streams-streamid-post-postid-response/)
+- [GetV1StreamsStreamidRejectTargetsResponse](https://apis.io/schemas/synoptic-com/synoptic-com-get-v1-streams-streamid-reject-targets-response/)
+- [GetV1StreamsStreamidResponse](https://apis.io/schemas/synoptic-com/synoptic-com-get-v1-streams-streamid-response/)
+- [PostV1StreamsStreamidPostRequest](https://apis.io/schemas/synoptic-com/synoptic-com-post-v1-streams-streamid-post-request/)
+- [PostV1StreamsStreamidPostResponse](https://apis.io/schemas/synoptic-com/synoptic-com-post-v1-streams-streamid-post-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Synoptic Com Context](https://apis.io/jsonld/synoptic-com/synoptic-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Synoptic API Rules](https://apis.io/rules/synoptic-com/synoptic-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Synoptic Domain Security](https://apis.io/security/synoptic-com/synoptic-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://synoptic.com/)
+- [Documentation](https://docs.synoptic.com/)
+- [Getting started](https://docs.synoptic.com/s/quick-starts/watch-a-stream-in-claude-code)
+- [API reference](https://docs.synoptic.com/s/rest/api-reference)
+- [Support](https://www.synoptic.com/contact)
+- [Blog](https://www.synoptic.com/blog)
+- [Terms of service](https://synoptic.com/terms)
+- [Privacy policy](https://synoptic.com/policy)
+
+## API Evangelist rating
+
+**Kin Score 48.1** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 61.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 27.7 |
+
+**Agent readiness 45.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/synoptic-com/](https://apis.io/providers/synoptic-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Synoptic: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/synoptic-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
