@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Synoptic provides a real‑time data API that aggregates news, filings, social media, and market‑moving information from diverse sources. It delivers low‑latency streams for traders, AI agents, and applications, enabling rapid decision‑making before headlines break. The platform unifies fragmented feeds into an event‑driven marketplace, offering customizable streams and a developer portal for integration.
+Synoptic provides a real‑time data API that aggregates news, filings, social media posts, and other market‑moving information into a unified stream. Traders, AI agents, and applications can subscribe to low‑latency feeds to act on events the moment they are published. The platform offers both REST and WebSocket endpoints, customizable streams, and a marketplace for data providers. Synoptic aims to reduce the time from headline to actionable insight, supporting financial, media, and research use cases.
 
-**Areas:** Data · Real-time · Finance · News · API
+**Areas:** Company · Real-time Data · Financial · News API · WebSocket
 
 ## Synoptic on APIs.io
 
@@ -74,19 +74,18 @@ Everything profiled for Synoptic is published on APIs.io rather than in this rep
 
 ### APIs (2)
 
-- [Synoptic AsyncAPI](https://apis.io/apis/synoptic-com/synoptic-asyncapi/) — AsyncAPI spec for Synoptic real‑time data streams.
-- [Synoptic API](https://apis.io/apis/synoptic-com/synoptic-com-api/) — Synoptic API as documented publicly: 17 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+- [Synoptic Streaming API](https://apis.io/apis/synoptic-com/synoptic-streaming-api/) — Real‑time streaming API providing market data events via AsyncAPI.
+- [Synoptic API](https://apis.io/apis/synoptic-com/synoptic-com-api/) — Synoptic API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (2)
+#### AsyncAPI (1)
 
 Event-driven and webhook contracts.
 
 - [Synoptic WebSocket API](https://apis.io/asyncapis/synoptic-com/synoptic-com-asyncapi/)
-- [Synoptic WebSocket API](https://apis.io/asyncapis/synoptic-com/synoptic-com-dev-asyncapi/)
 
 #### JSON Schema (6)
 
@@ -122,28 +121,26 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://synoptic.com/)
-- [Documentation](https://docs.synoptic.com/)
-- [Getting started](https://docs.synoptic.com/s/quick-starts/watch-a-stream-in-claude-code)
+- [Documentation](https://dev.synoptic.com/)
+- [Getting started](https://docs.synoptic.com/s/ai-onboarding)
 - [API reference](https://docs.synoptic.com/s/rest/api-reference)
-- [Support](https://www.synoptic.com/contact)
 - [Blog](https://www.synoptic.com/blog)
 - [Terms of service](https://synoptic.com/terms)
-- [Privacy policy](https://synoptic.com/policy)
 
 ## API Evangelist rating
 
-**Kin Score 48.1** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 40.3** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 63.3 |
-| Contract quality | 61.1 |
+| Discoverability | 57.1 |
+| Contract quality | 56.5 |
 | Contract governance | 79.1 |
-| Operational transparency | 14.3 |
-| Developer ergonomics | 45.2 |
-| Access clarity | 27.7 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 19.1 |
 
-**Agent readiness 45.9** — agent-ready (gated down from agent-native)
+**Agent readiness 20.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -151,29 +148,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | served (partial credit) |
+| Auth Clarity | — |
 | Idempotency | derived (partial credit) |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Event Surface Described | unknown |
 | Agent Skills | — |
-| Well Known Catalog | yes |
-| Consent Identity | signal |
+| Well Known Catalog | — |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
-| Dynamic Client Registration | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | paginated |
-| Operation Distinctiveness | distinct |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/synoptic-com/](https://apis.io/providers/synoptic-com/).
 
